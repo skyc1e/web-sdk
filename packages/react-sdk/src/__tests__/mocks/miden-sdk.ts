@@ -248,6 +248,7 @@ export const createMockWebClient = (
     submitNewTransactionWithProver: vi
       .fn()
       .mockResolvedValue(createMockTransactionId()),
+    submitNewTransactionBatch: vi.fn().mockResolvedValue(100),
     executeTransaction: vi
       .fn()
       .mockResolvedValue(createMockTransactionResult()),
@@ -318,6 +319,7 @@ type MockWebClientType = {
   newPswapCancelTransactionRequest: ReturnType<typeof vi.fn>;
   submitNewTransaction: ReturnType<typeof vi.fn>;
   submitNewTransactionWithProver: ReturnType<typeof vi.fn>;
+  submitNewTransactionBatch: ReturnType<typeof vi.fn>;
   executeTransaction: ReturnType<typeof vi.fn>;
   proveTransaction: ReturnType<typeof vi.fn>;
   submitProvenTransaction: ReturnType<typeof vi.fn>;

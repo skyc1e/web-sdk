@@ -163,6 +163,7 @@ export const NoteType = /* @__PURE__ */ _reexport("NoteType");
 export const OutputNote = /* @__PURE__ */ _reexport("OutputNote");
 
 // Transaction types
+export const BatchItem = /* @__PURE__ */ _reexport("BatchItem");
 export const TransactionFilter = /* @__PURE__ */ _reexport("TransactionFilter");
 export const TransactionProver = /* @__PURE__ */ _reexport("TransactionProver");
 export const TransactionRequestBuilder = /* @__PURE__ */ _reexport(
